@@ -1,0 +1,13 @@
+python-multipart
+langchain-community
+langchain-postgres
+psycopg2-binary
+pypdf
+langchain==1.2.15
+langchain-core==1.2.10
+langchain-openai==1.0.3
+langsmith==0.4.32
+openai==2.1.0
+python-dotenv==1.1.1
+PyYAML==6.0.3
+jsonschema==4.25.1

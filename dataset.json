@@ -1,0 +1,952 @@
+[
+  {
+    "id": "percepta_001",
+    "name": "Percepta Aurora Bloom",
+    "brand": "Percepta",
+    "gender": "feminino",
+    "price": 289.90,
+    "notes": {
+      "top": ["mandarina", "pera"],
+      "middle": ["jasmim", "peônia"],
+      "base": ["almíscar", "baunilha"]
+    },
+    "style": ["delicado", "romântico", "leve"],
+    "occasion": ["dia a dia", "trabalho", "encontros casuais"],
+    "season": ["primavera", "verão"],
+    "longevity": "moderada",
+    "projection": "leve",
+    "description": "Fragrância floral suave com toque adocicado, perfeita para dias leves e momentos delicados.",
+    "personality": ["doce", "gentil", "leve"]
+  },
+  {
+    "id": "percepta_002",
+    "name": "Percepta Noir Intense",
+    "brand": "Percepta",
+    "gender": "masculino",
+    "price": 349.90,
+    "notes": {
+      "top": ["pimenta preta", "bergamota"],
+      "middle": ["lavanda", "noz-moscada"],
+      "base": ["âmbar", "patchouli", "couro"]
+    },
+    "style": ["intenso", "sofisticado", "noturno"],
+    "occasion": ["noite", "encontros", "eventos formais"],
+    "season": ["outono", "inverno"],
+    "longevity": "alta",
+    "projection": "alta",
+    "description": "Perfume marcante e envolvente, ideal para noites elegantes e presença forte.",
+    "personality": ["confiante", "misterioso", "dominante"]
+  },
+  {
+    "id": "percepta_003",
+    "name": "Percepta Citrus Fresh",
+    "brand": "Percepta",
+    "gender": "unissex",
+    "price": 219.90,
+    "notes": {
+      "top": ["limão siciliano", "laranja"],
+      "middle": ["chá verde", "hortelã"],
+      "base": ["almíscar branco"]
+    },
+    "style": ["refrescante", "clean", "leve"],
+    "occasion": ["dia a dia", "academia", "calor"],
+    "season": ["verão", "primavera"],
+    "longevity": "baixa",
+    "projection": "leve",
+    "description": "Explosão cítrica refrescante, perfeita para dias quentes e momentos ativos.",
+    "personality": ["energético", "leve", "espontâneo"]
+  },
+  {
+    "id": "percepta_004",
+    "name": "Percepta Velvet Rose",
+    "brand": "Percepta",
+    "gender": "feminino",
+    "price": 329.90,
+    "notes": {
+      "top": ["framboesa", "pimenta rosa"],
+      "middle": ["rosa damascena", "violeta"],
+      "base": ["patchouli", "baunilha"]
+    },
+    "style": ["elegante", "romântico", "sedutor"],
+    "occasion": ["jantar", "encontros", "eventos"],
+    "season": ["outono", "inverno"],
+    "longevity": "alta",
+    "projection": "moderada",
+    "description": "Rosa intensa e aveludada com fundo quente e sensual.",
+    "personality": ["sofisticada", "marcante", "envolvente"]
+  },
+  {
+    "id": "percepta_005",
+    "name": "Percepta Urban Wood",
+    "brand": "Percepta",
+    "gender": "masculino",
+    "price": 299.90,
+    "notes": {
+      "top": ["toranja", "cardamomo"],
+      "middle": ["cedro", "lavanda"],
+      "base": ["vetiver", "madeira de sândalo"]
+    },
+    "style": ["amadeirado", "moderno", "urbano"],
+    "occasion": ["trabalho", "dia a dia"],
+    "season": ["outono", "primavera"],
+    "longevity": "moderada",
+    "projection": "moderada",
+    "description": "Perfume versátil com assinatura amadeirada limpa e contemporânea.",
+    "personality": ["prático", "confiante", "equilibrado"]
+  },
+  {
+    "id": "percepta_006",
+    "name": "Percepta Sweet Addiction",
+    "brand": "Percepta",
+    "gender": "feminino",
+    "price": 309.90,
+    "notes": {
+      "top": ["caramelo", "pêssego"],
+      "middle": ["flor de laranjeira", "jasmim"],
+      "base": ["baunilha", "fava tonka"]
+    },
+    "style": ["doce", "gourmand", "marcante"],
+    "occasion": ["noite", "balada", "encontros"],
+    "season": ["inverno", "outono"],
+    "longevity": "alta",
+    "projection": "alta",
+    "description": "Doce intenso e viciante com toque cremoso e quente.",
+    "personality": ["ousada", "chamativa", "sedutora"]
+  },
+  {
+    "id": "percepta_007",
+    "name": "Percepta Aqua Pulse",
+    "brand": "Percepta",
+    "gender": "masculino",
+    "price": 259.90,
+    "notes": {
+      "top": ["notas marinhas", "limão"],
+      "middle": ["lavanda", "alecrim"],
+      "base": ["âmbar cinza", "almíscar"]
+    },
+    "style": ["aquático", "fresco", "energético"],
+    "occasion": ["dia a dia", "esporte", "calor"],
+    "season": ["verão"],
+    "longevity": "moderada",
+    "projection": "leve",
+    "description": "Sensação de frescor oceânico com toque aromático.",
+    "personality": ["ativo", "leve", "dinâmico"]
+  },
+  {
+    "id": "percepta_008",
+    "name": "Percepta Mystic Oud",
+    "brand": "Percepta",
+    "gender": "unissex",
+    "price": 499.90,
+    "notes": {
+      "top": ["açafrão", "incenso"],
+      "middle": ["rosa", "oud"],
+      "base": ["âmbar", "madeiras escuras"]
+    },
+    "style": ["luxuoso", "oriental", "intenso"],
+    "occasion": ["eventos", "noite"],
+    "season": ["inverno"],
+    "longevity": "muito alta",
+    "projection": "alta",
+    "description": "Fragrância opulenta e profunda com assinatura oriental marcante.",
+    "personality": ["sofisticado", "imponente", "exótico"]
+  },
+  {
+    "id": "percepta_009",
+    "name": "Percepta Soft Linen",
+    "brand": "Percepta",
+    "gender": "unissex",
+    "price": 199.90,
+    "notes": {
+      "top": ["aldeídos", "limão"],
+      "middle": ["algodão", "íris"],
+      "base": ["almíscar branco"]
+    },
+    "style": ["clean", "suave", "minimalista"],
+    "occasion": ["trabalho", "dia a dia"],
+    "season": ["todas"],
+    "longevity": "baixa",
+    "projection": "leve",
+    "description": "Aroma de roupa limpa com sensação confortável e discreta.",
+    "personality": ["discreto", "organizado", "leve"]
+  },
+  {
+    "id": "percepta_010",
+    "name": "Percepta Golden Spice",
+    "brand": "Percepta",
+    "gender": "masculino",
+    "price": 339.90,
+    "notes": {
+      "top": ["canela", "cardamomo"],
+      "middle": ["tabaco", "lavanda"],
+      "base": ["baunilha", "madeiras quentes"]
+    },
+    "style": ["quente", "especiado", "sedutor"],
+    "occasion": ["noite", "encontros"],
+    "season": ["inverno", "outono"],
+    "longevity": "alta",
+    "projection": "alta",
+    "description": "Mistura quente e envolvente com especiarias e fundo adocicado.",
+    "personality": ["intenso", "marcante", "confiante"]
+  },
+  {
+    "id": "percepta_011",
+    "name": "Percepta Green Escape",
+    "brand": "Percepta",
+    "gender": "unissex",
+    "price": 249.90,
+    "notes": {
+      "top": ["folhas verdes", "maçã verde"],
+      "middle": ["chá verde", "bambu"],
+      "base": ["almíscar", "madeira clara"]
+    },
+    "style": ["natural", "fresco", "relaxante"],
+    "occasion": ["dia a dia", "natureza"],
+    "season": ["primavera", "verão"],
+    "longevity": "moderada",
+    "projection": "leve",
+    "description": "Sensação de natureza e tranquilidade com frescor verde.",
+    "personality": ["calmo", "leve", "equilibrado"]
+  },
+  {
+    "id": "percepta_012",
+    "name": "Percepta Dark Cherry",
+    "brand": "Percepta",
+    "gender": "feminino",
+    "price": 319.90,
+    "notes": {
+      "top": ["cereja", "licor"],
+      "middle": ["rosa", "amêndoa"],
+      "base": ["baunilha", "patchouli"]
+    },
+    "style": ["doce", "intenso", "sensual"],
+    "occasion": ["noite", "encontros"],
+    "season": ["outono", "inverno"],
+    "longevity": "alta",
+    "projection": "moderada",
+    "description": "Doce escuro e sofisticado com toque licoroso.",
+    "personality": ["sedutora", "ousada", "marcante"]
+  },
+  {
+    "id": "percepta_013",
+    "name": "Percepta Amber Whisper",
+    "brand": "Percepta",
+    "gender": "unissex",
+    "price": 279.90,
+    "notes": {
+      "top": ["bergamota"],
+      "middle": ["âmbar", "jasmim"],
+      "base": ["baunilha", "almíscar"]
+    },
+    "style": ["quente", "aconchegante"],
+    "occasion": ["dia a dia", "noite leve"],
+    "season": ["outono", "inverno"],
+    "longevity": "moderada",
+    "projection": "moderada",
+    "description": "Âmbar suave com fundo confortável e levemente doce.",
+    "personality": ["calmo", "acolhedor"]
+  },
+  {
+    "id": "percepta_014",
+    "name": "Percepta Solar Neroli",
+    "brand": "Percepta",
+    "gender": "unissex",
+    "price": 269.90,
+    "notes": {
+      "top": ["neroli", "laranja amarga"],
+      "middle": ["flor de laranjeira"],
+      "base": ["almíscar"]
+    },
+    "style": ["fresco", "luminoso"],
+    "occasion": ["dia", "praia"],
+    "season": ["verão"],
+    "longevity": "baixa",
+    "projection": "leve",
+    "description": "Cítrico floral ensolarado e elegante.",
+    "personality": ["leve", "radiante"]
+  },
+  {
+    "id": "percepta_015",
+    "name": "Percepta Leather Code",
+    "brand": "Percepta",
+    "gender": "masculino",
+    "price": 379.90,
+    "notes": {
+      "top": ["cardamomo"],
+      "middle": ["couro", "íris"],
+      "base": ["vetiver", "âmbar"]
+    },
+    "style": ["intenso", "sofisticado"],
+    "occasion": ["noite", "formal"],
+    "season": ["inverno"],
+    "longevity": "alta",
+    "projection": "alta",
+    "description": "Couro elegante com assinatura moderna e seca.",
+    "personality": ["forte", "refinado"]
+  },
+  {
+    "id": "percepta_016",
+    "name": "Percepta Berry Kiss",
+    "brand": "Percepta",
+    "gender": "feminino",
+    "price": 259.90,
+    "notes": {
+      "top": ["morango", "framboesa"],
+      "middle": ["rosa"],
+      "base": ["baunilha"]
+    },
+    "style": ["doce", "jovial"],
+    "occasion": ["casual", "dia"],
+    "season": ["primavera"],
+    "longevity": "moderada",
+    "projection": "moderada",
+    "description": "Frutado doce e divertido com toque floral.",
+    "personality": ["alegre", "leve"]
+  },
+  {
+    "id": "percepta_017",
+    "name": "Percepta Ice Mint",
+    "brand": "Percepta",
+    "gender": "unissex",
+    "price": 229.90,
+    "notes": {
+      "top": ["hortelã", "limão"],
+      "middle": ["chá verde"],
+      "base": ["almíscar"]
+    },
+    "style": ["gelado", "refrescante"],
+    "occasion": ["academia", "calor"],
+    "season": ["verão"],
+    "longevity": "baixa",
+    "projection": "leve",
+    "description": "Frescor gelado com toque herbal energizante.",
+    "personality": ["ativo", "energético"]
+  },
+  {
+    "id": "percepta_018",
+    "name": "Percepta Vanilla Sky",
+    "brand": "Percepta",
+    "gender": "feminino",
+    "price": 299.90,
+    "notes": {
+      "top": ["baunilha", "leite"],
+      "middle": ["jasmim"],
+      "base": ["fava tonka"]
+    },
+    "style": ["cremoso", "doce"],
+    "occasion": ["noite", "casual"],
+    "season": ["inverno"],
+    "longevity": "alta",
+    "projection": "moderada",
+    "description": "Baunilha cremosa e confortável com toque floral.",
+    "personality": ["acolhedora", "delicada"]
+  },
+  {
+    "id": "percepta_019",
+    "name": "Percepta Ocean Drift",
+    "brand": "Percepta",
+    "gender": "masculino",
+    "price": 249.90,
+    "notes": {
+      "top": ["notas marinhas"],
+      "middle": ["lavanda"],
+      "base": ["âmbar"]
+    },
+    "style": ["aquático", "limpo"],
+    "occasion": ["dia", "trabalho"],
+    "season": ["verão"],
+    "longevity": "moderada",
+    "projection": "leve",
+    "description": "Brisa oceânica com toque aromático limpo.",
+    "personality": ["leve", "organizado"]
+  },
+  {
+    "id": "percepta_020",
+    "name": "Percepta Smoky Oud",
+    "brand": "Percepta",
+    "gender": "unissex",
+    "price": 519.90,
+    "notes": {
+      "top": ["incenso"],
+      "middle": ["oud"],
+      "base": ["madeiras escuras"]
+    },
+    "style": ["intenso", "místico"],
+    "occasion": ["noite", "eventos"],
+    "season": ["inverno"],
+    "longevity": "muito alta",
+    "projection": "alta",
+    "description": "Oud esfumaçado profundo e marcante.",
+    "personality": ["imponente", "misterioso"]
+  },
+  {
+    "id": "percepta_021",
+    "name": "Percepta Fresh Cotton",
+    "brand": "Percepta",
+    "gender": "unissex",
+    "price": 189.90,
+    "notes": {
+      "top": ["aldeídos"],
+      "middle": ["algodão"],
+      "base": ["almíscar"]
+    },
+    "style": ["clean", "minimalista"],
+    "occasion": ["trabalho", "dia"],
+    "season": ["todas"],
+    "longevity": "baixa",
+    "projection": "leve",
+    "description": "Cheiro de roupa limpa e conforto.",
+    "personality": ["discreto", "simples"]
+  },
+  {
+    "id": "percepta_022",
+    "name": "Percepta Spicy Night",
+    "brand": "Percepta",
+    "gender": "masculino",
+    "price": 329.90,
+    "notes": {
+      "top": ["pimenta", "canela"],
+      "middle": ["tabaco"],
+      "base": ["baunilha"]
+    },
+    "style": ["quente", "sedutor"],
+    "occasion": ["noite"],
+    "season": ["inverno"],
+    "longevity": "alta",
+    "projection": "alta",
+    "description": "Especiado quente com fundo doce.",
+    "personality": ["intenso", "marcante"]
+  },
+  {
+    "id": "percepta_023",
+    "name": "Percepta Floral Breeze",
+    "brand": "Percepta",
+    "gender": "feminino",
+    "price": 269.90,
+    "notes": {
+      "top": ["lírio"],
+      "middle": ["jasmim"],
+      "base": ["almíscar"]
+    },
+    "style": ["floral", "leve"],
+    "occasion": ["dia"],
+    "season": ["primavera"],
+    "longevity": "moderada",
+    "projection": "leve",
+    "description": "Floral leve e arejado.",
+    "personality": ["suave", "delicada"]
+  },
+  {
+    "id": "percepta_024",
+    "name": "Percepta Dark Coffee",
+    "brand": "Percepta",
+    "gender": "unissex",
+    "price": 359.90,
+    "notes": {
+      "top": ["café"],
+      "middle": ["cacau"],
+      "base": ["baunilha"]
+    },
+    "style": ["gourmand", "intenso"],
+    "occasion": ["noite"],
+    "season": ["inverno"],
+    "longevity": "alta",
+    "projection": "moderada",
+    "description": "Aroma de café profundo e doce.",
+    "personality": ["ousado", "marcante"]
+  },
+  {
+    "id": "percepta_025",
+    "name": "Percepta Citrus Bloom",
+    "brand": "Percepta",
+    "gender": "feminino",
+    "price": 269.90,
+    "notes": {
+      "top": ["limão siciliano", "bergamota"],
+      "middle": ["jasmim", "flor de laranjeira"],
+      "base": ["almíscar", "madeira clara"]
+    },
+    "style": ["cítrico", "floral", "leve"],
+    "occasion": ["dia", "trabalho"],
+    "season": ["primavera", "verão"],
+    "longevity": "moderada",
+    "projection": "leve",
+    "description": "Cítrico floral delicado com sensação fresca e luminosa.",
+    "personality": ["leve", "radiante"]
+  },
+  {
+    "id": "percepta_026",
+    "name": "Percepta Midnight Amber",
+    "brand": "Percepta",
+    "gender": "unissex",
+    "price": 379.90,
+    "notes": {
+      "top": ["pimenta preta"],
+      "middle": ["âmbar", "resinas"],
+      "base": ["baunilha", "madeiras escuras"]
+    },
+    "style": ["intenso", "quente", "noturno"],
+    "occasion": ["noite", "eventos"],
+    "season": ["inverno"],
+    "longevity": "alta",
+    "projection": "alta",
+    "description": "Âmbar profundo e envolvente com fundo quente e sofisticado.",
+    "personality": ["marcante", "misterioso"]
+  },
+  {
+    "id": "percepta_027",
+    "name": "Percepta Green Tea Zen",
+    "brand": "Percepta",
+    "gender": "unissex",
+    "price": 249.90,
+    "notes": {
+      "top": ["chá verde", "limão"],
+      "middle": ["jasmim", "bambu"],
+      "base": ["almíscar"]
+    },
+    "style": ["fresco", "calmo", "natural"],
+    "occasion": ["dia", "relaxamento"],
+    "season": ["primavera"],
+    "longevity": "moderada",
+    "projection": "leve",
+    "description": "Frescor herbal com sensação de equilíbrio e tranquilidade.",
+    "personality": ["calmo", "equilibrado"]
+  },
+  {
+    "id": "percepta_028",
+    "name": "Percepta Pink Sugar Rush",
+    "brand": "Percepta",
+    "gender": "feminino",
+    "price": 299.90,
+    "notes": {
+      "top": ["açúcar", "framboesa"],
+      "middle": ["caramelo"],
+      "base": ["baunilha", "almíscar"]
+    },
+    "style": ["doce", "gourmand", "jovial"],
+    "occasion": ["casual", "noite"],
+    "season": ["outono", "inverno"],
+    "longevity": "alta",
+    "projection": "alta",
+    "description": "Doce intenso e divertido com assinatura viciante.",
+    "personality": ["alegre", "ousada"]
+  },
+  {
+    "id": "percepta_029",
+    "name": "Percepta Marine Breeze",
+    "brand": "Percepta",
+    "gender": "masculino",
+    "price": 259.90,
+    "notes": {
+      "top": ["notas marinhas", "bergamota"],
+      "middle": ["lavanda"],
+      "base": ["âmbar", "almíscar"]
+    },
+    "style": ["aquático", "fresco"],
+    "occasion": ["dia", "calor"],
+    "season": ["verão"],
+    "longevity": "moderada",
+    "projection": "leve",
+    "description": "Brisa marinha limpa com toque aromático elegante.",
+    "personality": ["leve", "dinâmico"]
+  },
+  {
+    "id": "percepta_030",
+    "name": "Percepta Velvet Plum",
+    "brand": "Percepta",
+    "gender": "feminino",
+    "price": 329.90,
+    "notes": {
+      "top": ["ameixa", "framboesa"],
+      "middle": ["rosa", "jasmim"],
+      "base": ["patchouli", "baunilha"]
+    },
+    "style": ["frutado", "sedutor"],
+    "occasion": ["noite", "encontros"],
+    "season": ["outono", "inverno"],
+    "longevity": "alta",
+    "projection": "moderada",
+    "description": "Frutado escuro com toque floral e fundo quente.",
+    "personality": ["sensual", "marcante"]
+  },
+  {
+    "id": "percepta_031",
+    "name": "Percepta Cedar Essence",
+    "brand": "Percepta",
+    "gender": "masculino",
+    "price": 299.90,
+    "notes": {
+      "top": ["bergamota"],
+      "middle": ["cedro"],
+      "base": ["vetiver", "âmbar"]
+    },
+    "style": ["amadeirado", "clean"],
+    "occasion": ["trabalho", "dia"],
+    "season": ["todas"],
+    "longevity": "moderada",
+    "projection": "moderada",
+    "description": "Madeira limpa e elegante com assinatura moderna.",
+    "personality": ["confiante", "equilibrado"]
+  },
+  {
+    "id": "percepta_032",
+    "name": "Percepta White Blossom",
+    "brand": "Percepta",
+    "gender": "feminino",
+    "price": 279.90,
+    "notes": {
+      "top": ["flor de laranjeira"],
+      "middle": ["jasmim", "tuberosa"],
+      "base": ["almíscar"]
+    },
+    "style": ["floral branco", "delicado"],
+    "occasion": ["dia", "casual"],
+    "season": ["primavera"],
+    "longevity": "moderada",
+    "projection": "leve",
+    "description": "Floral branco elegante com toque suave e feminino.",
+    "personality": ["delicada", "elegante"]
+  },
+  {
+    "id": "percepta_033",
+    "name": "Percepta Spiced Vanilla",
+    "brand": "Percepta",
+    "gender": "unissex",
+    "price": 319.90,
+    "notes": {
+      "top": ["canela"],
+      "middle": ["baunilha"],
+      "base": ["fava tonka", "âmbar"]
+    },
+    "style": ["doce", "especiado"],
+    "occasion": ["noite"],
+    "season": ["inverno"],
+    "longevity": "alta",
+    "projection": "moderada",
+    "description": "Baunilha quente com toque especiado envolvente.",
+    "personality": ["acolhedor", "marcante"]
+  },
+  {
+    "id": "percepta_034",
+    "name": "Percepta Fresh Lemonade",
+    "brand": "Percepta",
+    "gender": "unissex",
+    "price": 219.90,
+    "notes": {
+      "top": ["limão", "açúcar"],
+      "middle": ["hortelã"],
+      "base": ["almíscar"]
+    },
+    "style": ["cítrico", "refrescante"],
+    "occasion": ["calor", "dia"],
+    "season": ["verão"],
+    "longevity": "baixa",
+    "projection": "leve",
+    "description": "Cítrico doce e refrescante como uma limonada gelada.",
+    "personality": ["energético", "leve"]
+  },
+  {
+    "id": "percepta_035",
+    "name": "Percepta Dark Woods",
+    "brand": "Percepta",
+    "gender": "masculino",
+    "price": 359.90,
+    "notes": {
+      "top": ["pimenta preta"],
+      "middle": ["cedro", "patchouli"],
+      "base": ["madeiras escuras", "âmbar"]
+    },
+    "style": ["amadeirado", "intenso"],
+    "occasion": ["noite"],
+    "season": ["inverno"],
+    "longevity": "alta",
+    "projection": "alta",
+    "description": "Madeiras profundas com toque especiado e masculino.",
+    "personality": ["forte", "marcante"]
+  },
+  {
+    "id": "percepta_036",
+    "name": "Percepta Soft Musk",
+    "brand": "Percepta",
+    "gender": "unissex",
+    "price": 239.90,
+    "notes": {
+      "top": ["aldeídos"],
+      "middle": ["íris"],
+      "base": ["almíscar branco"]
+    },
+    "style": ["clean", "suave"],
+    "occasion": ["trabalho", "dia"],
+    "season": ["todas"],
+    "longevity": "baixa",
+    "projection": "leve",
+    "description": "Almíscar limpo e confortável com toque elegante.",
+    "personality": ["discreto", "calmo"]
+  },
+  {
+    "id": "percepta_037",
+    "name": "Percepta Sunlit Peach",
+    "brand": "Percepta",
+    "gender": "feminino",
+    "price": 259.90,
+    "notes": {
+      "top": ["pêssego", "tangerina"],
+      "middle": ["flor de laranjeira"],
+      "base": ["almíscar", "baunilha"]
+    },
+    "style": ["frutado", "leve", "radiante"],
+    "occasion": ["dia", "verão", "casual"],
+    "season": ["verão", "primavera"],
+    "longevity": "moderada",
+    "projection": "leve",
+    "description": "Frutado luminoso com doçura suave e toque solar.",
+    "personality": ["alegre", "leve", "espontânea"]
+  },
+  {
+    "id": "percepta_038",
+    "name": "Percepta Silver Iris",
+    "brand": "Percepta",
+    "gender": "unissex",
+    "price": 339.90,
+    "notes": {
+      "top": ["bergamota"],
+      "middle": ["íris", "violeta"],
+      "base": ["almíscar", "madeira clara"]
+    },
+    "style": ["elegante", "clean", "sofisticado"],
+    "occasion": ["trabalho", "formal"],
+    "season": ["todas"],
+    "longevity": "moderada",
+    "projection": "moderada",
+    "description": "Íris elegante com fundo limpo e refinado.",
+    "personality": ["sofisticado", "discreto"]
+  },
+  {
+    "id": "percepta_039",
+    "name": "Percepta Fire Amber",
+    "brand": "Percepta",
+    "gender": "unissex",
+    "price": 379.90,
+    "notes": {
+      "top": ["pimenta rosa"],
+      "middle": ["âmbar"],
+      "base": ["baunilha", "madeira quente"]
+    },
+    "style": ["quente", "intenso", "envolvente"],
+    "occasion": ["noite", "inverno"],
+    "season": ["inverno"],
+    "longevity": "alta",
+    "projection": "alta",
+    "description": "Âmbar quente com toque picante e fundo doce.",
+    "personality": ["intenso", "marcante"]
+  },
+  {
+    "id": "percepta_040",
+    "name": "Percepta Blue Sage",
+    "brand": "Percepta",
+    "gender": "masculino",
+    "price": 269.90,
+    "notes": {
+      "top": ["sálvia", "limão"],
+      "middle": ["lavanda"],
+      "base": ["vetiver", "âmbar"]
+    },
+    "style": ["aromático", "fresco", "moderno"],
+    "occasion": ["trabalho", "dia"],
+    "season": ["primavera", "verão"],
+    "longevity": "moderada",
+    "projection": "moderada",
+    "description": "Aromático fresco com assinatura limpa e elegante.",
+    "personality": ["equilibrado", "confiante"]
+  },
+  {
+    "id": "percepta_041",
+    "name": "Percepta Cocoa Dream",
+    "brand": "Percepta",
+    "gender": "feminino",
+    "price": 319.90,
+    "notes": {
+      "top": ["cacau", "avelã"],
+      "middle": ["baunilha"],
+      "base": ["fava tonka"]
+    },
+    "style": ["gourmand", "cremoso", "doce"],
+    "occasion": ["noite", "inverno"],
+    "season": ["inverno"],
+    "longevity": "alta",
+    "projection": "moderada",
+    "description": "Doce cremoso com destaque de chocolate e baunilha.",
+    "personality": ["acolhedora", "sensual"]
+  },
+  {
+    "id": "percepta_042",
+    "name": "Percepta Fresh Fig",
+    "brand": "Percepta",
+    "gender": "unissex",
+    "price": 289.90,
+    "notes": {
+      "top": ["figo", "folhas verdes"],
+      "middle": ["chá verde"],
+      "base": ["madeira clara"]
+    },
+    "style": ["verde", "natural", "elegante"],
+    "occasion": ["dia", "casual"],
+    "season": ["primavera"],
+    "longevity": "moderada",
+    "projection": "leve",
+    "description": "Figo fresco com toque verde sofisticado.",
+    "personality": ["natural", "calmo"]
+  },
+  {
+    "id": "percepta_043",
+    "name": "Percepta Night Orchid",
+    "brand": "Percepta",
+    "gender": "feminino",
+    "price": 349.90,
+    "notes": {
+      "top": ["ameixa"],
+      "middle": ["orquídea"],
+      "base": ["patchouli", "baunilha"]
+    },
+    "style": ["floral", "noturno", "sedutor"],
+    "occasion": ["noite", "eventos"],
+    "season": ["outono", "inverno"],
+    "longevity": "alta",
+    "projection": "moderada",
+    "description": "Floral escuro e envolvente com fundo doce.",
+    "personality": ["misteriosa", "elegante"]
+  },
+  {
+    "id": "percepta_044",
+    "name": "Percepta Ice Citrus",
+    "brand": "Percepta",
+    "gender": "unissex",
+    "price": 229.90,
+    "notes": {
+      "top": ["limão", "toranja"],
+      "middle": ["hortelã"],
+      "base": ["almíscar"]
+    },
+    "style": ["cítrico", "gelado", "refrescante"],
+    "occasion": ["calor", "esporte"],
+    "season": ["verão"],
+    "longevity": "baixa",
+    "projection": "leve",
+    "description": "Explosão cítrica gelada extremamente refrescante.",
+    "personality": ["energético", "ativo"]
+  },
+  {
+    "id": "percepta_045",
+    "name": "Percepta Sandal Calm",
+    "brand": "Percepta",
+    "gender": "unissex",
+    "price": 309.90,
+    "notes": {
+      "top": ["leite"],
+      "middle": ["sândalo"],
+      "base": ["almíscar"]
+    },
+    "style": ["cremoso", "calmo", "minimalista"],
+    "occasion": ["dia", "relaxamento"],
+    "season": ["outono"],
+    "longevity": "moderada",
+    "projection": "leve",
+    "description": "Sândalo cremoso com sensação relaxante.",
+    "personality": ["calmo", "equilibrado"]
+  },
+  {
+    "id": "percepta_046",
+    "name": "Percepta Wild Tobacco",
+    "brand": "Percepta",
+    "gender": "masculino",
+    "price": 359.90,
+    "notes": {
+      "top": ["mel"],
+      "middle": ["tabaco"],
+      "base": ["baunilha", "madeiras"]
+    },
+    "style": ["quente", "intenso", "masculino"],
+    "occasion": ["noite", "inverno"],
+    "season": ["inverno"],
+    "longevity": "alta",
+    "projection": "alta",
+    "description": "Tabaco doce com fundo quente e marcante.",
+    "personality": ["forte", "confiante"]
+  },
+  {
+    "id": "percepta_047",
+    "name": "Percepta White Tea",
+    "brand": "Percepta",
+    "gender": "unissex",
+    "price": 239.90,
+    "notes": {
+      "top": ["chá branco"],
+      "middle": ["flor branca"],
+      "base": ["almíscar"]
+    },
+    "style": ["leve", "clean", "delicado"],
+    "occasion": ["trabalho", "dia"],
+    "season": ["primavera", "verão"],
+    "longevity": "baixa",
+    "projection": "leve",
+    "description": "Aroma leve e relaxante com sensação limpa.",
+    "personality": ["discreto", "tranquilo"]
+  },
+  {
+    "id": "percepta_048",
+    "name": "Percepta Crimson Night",
+    "brand": "Percepta",
+    "gender": "unissex",
+    "price": 389.90,
+    "notes": {
+      "top": ["cereja", "pimenta"],
+      "middle": ["rosa escura"],
+      "base": ["âmbar", "patchouli"]
+    },
+    "style": ["intenso", "sedutor", "noturno"],
+    "occasion": ["noite", "eventos"],
+    "season": ["outono", "inverno"],
+    "longevity": "alta",
+    "projection": "alta",
+    "description": "Doce escuro com toque picante e fundo quente.",
+    "personality": ["ousado", "marcante"]
+  },
+  {
+    "id": "percepta_049",
+    "name": "Percepta Honey Bloom",
+    "brand": "Percepta",
+    "gender": "feminino",
+    "price": 279.90,
+    "notes": {
+      "top": ["mel", "pera"],
+      "middle": ["jasmim"],
+      "base": ["baunilha", "almíscar"]
+    },
+    "style": ["doce", "floral", "delicado"],
+    "occasion": ["dia", "casual"],
+    "season": ["primavera"],
+    "longevity": "moderada",
+    "projection": "leve",
+    "description": "Doce floral suave com toque de mel e leveza.",
+    "personality": ["doce", "gentil"]
+  },
+  {
+    "id": "percepta_050",
+    "name": "Percepta Steel Vetiver",
+    "brand": "Percepta",
+    "gender": "masculino",
+    "price": 319.90,
+    "notes": {
+      "top": ["bergamota"],
+      "middle": ["vetiver"],
+      "base": ["madeira seca", "âmbar"]
+    },
+    "style": ["seco", "elegante", "moderno"],
+    "occasion": ["trabalho", "formal"],
+    "season": ["outono", "primavera"],
+    "longevity": "alta",
+    "projection": "moderada",
+    "description": "Vetiver seco com assinatura elegante e sofisticada.",
+    "personality": ["confiante", "discreto"]
+  }
+]
